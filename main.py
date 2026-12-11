@@ -1,3 +1,4 @@
+print("To jest kalkulator - podaj liczby")
 a = float(input("podaj A: "))
 b = float(input("podaj B: "))
 operacja = input("podaj operacje: ")
